@@ -1,6 +1,5 @@
 # miniEvoAgent
 
-English 
 
 miniEvoAgent is a compact, testable learning project inspired by
 [EvoAgentX](https://github.com/EvoAgentX/EvoAgentX). It keeps the core ideas of
